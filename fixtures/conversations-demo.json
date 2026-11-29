@@ -1,0 +1,125 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "title": "Library display",
+    "create_time": 1780086400,
+    "update_time": 1780086460,
+    "current_node": "assistant",
+    "mapping": {
+      "user": {
+        "parent": null,
+        "message": {
+          "id": "u",
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1780086400,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Plan a library display about weather and clouds."
+            ]
+          }
+        }
+      },
+      "assistant": {
+        "parent": "user",
+        "message": {
+          "id": "a",
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1780086460,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Use picture books and a weather wheel."
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "title": "Paper folding workshop",
+    "create_time": 1780172800,
+    "update_time": 1780172860,
+    "current_node": "assistant",
+    "mapping": {
+      "user": {
+        "parent": null,
+        "message": {
+          "id": "u",
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1780172800,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "What should be on a checklist for a paper-folding workshop?"
+            ]
+          }
+        }
+      },
+      "assistant": {
+        "parent": "user",
+        "message": {
+          "id": "a",
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1780172860,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Prepare a sample, paper, and table space."
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "title": "Python sorting examples",
+    "create_time": 1780259200,
+    "update_time": 1780259260,
+    "current_node": "assistant",
+    "mapping": {
+      "user": {
+        "parent": null,
+        "message": {
+          "id": "u",
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1780259200,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Explain sorting and testing in a small Python project."
+            ]
+          }
+        }
+      },
+      "assistant": {
+        "parent": "user",
+        "message": {
+          "id": "a",
+          "author": {
+            "role": "assistant"
+          },
+          "create_time": 1780259260,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Use a deterministic key and test duplicate values."
+            ]
+          }
+        }
+      }
+    }
+  }
+]

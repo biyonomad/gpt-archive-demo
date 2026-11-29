@@ -1,42 +1,14 @@
-# Conversation Archive Demo
+# GPT Archive
 
-An offline browser demonstration of searching and reading a conversation archive.
+GPT Archive builds a local index of exported conversations. This edition recovers the original dashboard, token search and search worker, conversation-tree processing, activity analytics, category overlays, and archive discovery. The included conversations are fictional.
 
-## Problem
+## Run the demo
 
-A useful personal archive needs a way to locate a conversation without relying on an outside service.
+With Python 3.10 or newer, run `python3 demo.py` followed by `python3 assets/serve.py`. Open the loopback URL printed by the server. Use the Explorer to search for **weather** and the First Mention view to inspect the earliest synthetic example. Use Ctrl+C to close this demo server. Tests run with `python3 -m unittest discover -s tests -v`.
 
-## Features
+## Data boundaries
 
-Search titles and message text, browsable result cards, keyboard-friendly controls and a result count.
-
-## Technology
-
-HTML, CSS and JavaScript. Node.js provides the optional test runner.
-
-## Architecture
-
-`archive.js` exposes a pure fixture search for tests and renders the same search in the browser. DOM nodes are filled with text.
-
-## Installation
-
-Open `index.html` in a modern desktop browser.
-
-## Demo
-
-Search for `weather` or `checklist` and open the matching conversation.
-
-## Integrations and privacy
-
-The conversations were written for the demo. The page uses local files, keeps the query in memory and has zero external dependencies. This edition requires no account or service configuration.
-
-## Status and scope
-
-Demo edition. This newly implemented sample demonstrates search and reading. Original export ingestion, indexing, launchers, migration, local service and private conversations are outside this edition.
-
-## Tests
-
-Run `node --test test.cjs` with Node.js 20 or newer.
+The demo uses the fixtures in this repository. Generated product data is ignored by Git. The server only binds to loopback and serves an allowlist of UI resources and synthetic indexes. Original archives, account links, source paths, macOS launchers, and production ZIP update and rollback orchestration are outside this edition. The retained processors support the local index workflow; the public demo has only been exercised on fictional data.
 
 ## License
 

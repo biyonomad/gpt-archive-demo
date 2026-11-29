@@ -1,16 +1,61 @@
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Conversation Archive Demo</title>
-<link rel="stylesheet" href="style.css">
-<script src="archive.js" defer></script>
-<main>
-  <h1>Conversation Archive</h1>
-  <p>Search two fictional conversations.</p>
-  <label for="query">Title or message text</label>
-  <input type="search" id="query" autocomplete="off">
-  <p id="count" aria-live="polite"></p>
-  <div id="results"></div>
-</main>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>GPT Archive · Your life in conversations</title>
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script type="module" src="assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="archive-nav">
+      <a class="brand" href="#home"
+        ><span class="brand-icon">✳</span
+        ><span>GPT Archive<small>Your life in conversations</small></span></a
+      >
+      <nav aria-label="Primary navigation">
+        <a href="#home" data-view="home">Home</a
+        ><a href="#timeline" data-view="timeline">Timeline</a
+        ><a href="#topics" data-view="topics">Topics</a
+        ><a href="#discover" data-view="discover">Discover</a
+        ><a href="#explorer" data-view="explorer">Explorer</a
+        ><a href="#insights" data-view="insights">Insights</a>
+      </nav>
+      <button class="quiet nav-search" id="top-search">
+        ⌕ Search <kbd>⌘ K</kbd>
+      </button>
+    </header>
+    <div class="workspace">
+      <div class="archive-context">
+        <span id="breadcrumb">Your archive / Home</span>
+        <div class="context-actions">
+          <span class="local-dot">On your Mac</span
+          ><button class="text-btn" id="quality-open">About your data ↗</button>
+        </div>
+      </div>
+      <main id="main" tabindex="-1">
+        <div class="loading" role="status">
+          Opening your archive…
+          <div class="skeleton"></div>
+        </div>
+      </main>
+      <footer>
+        GPT Archive <span>•</span> Local. Personal. Yours.
+        <span id="footer-period"></span>
+      </footer>
+    </div>
+    <dialog id="detail">
+      <div class="dialog-head">
+        <span class="eyebrow">A MOMENT IN YOUR ARCHIVE</span
+        ><button class="quiet" id="detail-close" aria-label="Close detail">
+          Close ×
+        </button>
+      </div>
+      <div id="detail-body"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
 </html>
