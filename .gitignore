@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.swiftpm/
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+*.sqlite*
+*.log

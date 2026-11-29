@@ -1,0 +1,7 @@
+:root { font: 1rem/1.6 system-ui, sans-serif; color: #1b2b2c; background: #f3f7f5; }
+main { max-width: 45rem; margin: 2rem auto; padding: 0 1rem; }
+label { display: block; font-weight: 650; }
+input { display: block; box-sizing: border-box; width: 100%; padding: .55rem; font: inherit; }
+details { border: 1px solid #768f88; margin: .6rem 0; padding: .8rem; border-radius: .4rem; background: white; }
+summary { cursor: pointer; font-weight: 650; }
+:focus-visible { outline: .15rem solid #005b51; outline-offset: .13rem; }
